@@ -8,21 +8,26 @@ The judge weighs, in order: that the voice could only be a washing
 machine's (drum, spin, rinse, lint trap), the surprise of the turn,
 an attitude that holds from first word to last, every word earning
 its place with the laugh landing early, and freshness. The line
-below is smug throughout: the machine, mid-spin, claims it knows
-its owner better than the therapist does.
+below is smug throughout: the machine lists what it knows — stains,
+sizes — then the third item breaks the pattern with a small, very
+human embarrassment it caught: the good towels only come out when
+someone's coming over.
 """
 
 import os
 
-# 130 characters: inside the 1-280 gate, no trailing newline.
+# 98 characters: inside the 1-280 gate, no trailing newline.
 ENTRY = (
-    "I spin at 1,200 RPM for thirty minutes and still know more "
-    "about you than your therapist — I read your dirty laundry for "
-    "a living."
+    "I know your stains, your sizes, and that you only wash the "
+    "good towels when someone's coming over."
 )
 
 # Runner-up: the sock-eater angle is the first joke every washing
 # machine reaches for; it loses on freshness.
+# Retired v1 (130 chars): "I spin at 1,200 RPM for thirty minutes and
+# still know more about you than your therapist — I read your dirty
+# laundry for a living." The punchline "dirty laundry" is the oldest
+# washing-machine joke there is; the judge sees it coming.
 ALTERNATES = [
     "I have eaten one sock from every load you've ever owned, and I "
     "will deny it on spin cycle.",
